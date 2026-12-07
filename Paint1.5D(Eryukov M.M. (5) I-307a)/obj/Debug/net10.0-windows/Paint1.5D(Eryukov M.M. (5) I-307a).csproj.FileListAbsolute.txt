@@ -1,0 +1,16 @@
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\PaintApp.Form1.resources
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).csproj.GenerateResource.cache
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).AssemblyInfoInputs.cache
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).AssemblyInfo.cs
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).csproj.CoreCompileInputs.cache
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\bin\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).exe
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\bin\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).deps.json
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\bin\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).runtimeconfig.json
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\bin\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).dll
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\bin\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).pdb
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).dll
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\refint\Paint1.5D(Eryukov M.M. (5) I-307a).dll
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).pdb
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\Paint1.5D(Eryukov M.M. (5) I-307a).genruntimeconfig.cache
+C:\Users\copyt\source\repos\PaintApp\Paint1.5D(Eryukov M.M. (5) I-307a)\obj\Debug\net10.0-windows\ref\Paint1.5D(Eryukov M.M. (5) I-307a).dll

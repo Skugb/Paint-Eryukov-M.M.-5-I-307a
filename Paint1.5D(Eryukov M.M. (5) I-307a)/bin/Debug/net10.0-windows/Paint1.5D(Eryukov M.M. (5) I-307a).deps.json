@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Paint1.5D(Eryukov M.M. (5) I-307a)/1.0.0": {
+        "runtime": {
+          "Paint1.5D(Eryukov M.M. (5) I-307a).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Paint1.5D(Eryukov M.M. (5) I-307a)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
